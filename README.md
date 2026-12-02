@@ -2,14 +2,19 @@
 
 Учусь на первом курсе прикладной информатики. Окончил специальность «Информационные системы и программирование» с отличием. Интересуюсь разработкой на Python и управлением IT-проектами.
 
-## Избранные работы
+## Умная парковка · дипломный проект
 
-| Проект | Что можно посмотреть |
+Как из кадра камеры получается запись в истории водителя: YOLO находит номер, EasyOCR читает его, FastAPI ведёт сессию в SQLite, а Android-клиент показывает зону и время стоянки.
+
+[![Карта парковок, выбор зоны и таймер в приложении водителя](https://raw.githubusercontent.com/SashaStudios/smart-parking/main/docs/gallery/android.png)](https://github.com/SashaStudios/smart-parking)
+
+[Открыть проект и запустить демо](https://github.com/SashaStudios/smart-parking#readme) · [Посмотреть обработку видеопотока](https://github.com/SashaStudios/smart-parking/blob/main/vision/load.py)
+
+## Ещё четыре работы
+
+| Проект | Что можно увидеть |
 | --- | --- |
-| [Парковочный сервис](https://github.com/SashaStudios/smart-parking) | Как данные с камеры проходят через YOLO, EasyOCR и FastAPI в приложение на Kotlin. |
-| [Корректор русского текста](https://github.com/SashaStudios/russian-spellchecker) | Как Django принимает текст, модель T5 исправляет его, а интерфейс показывает изменения. |
-| [Оценка квартиры](https://github.com/SashaStudios/apartment-price-estimator) | Как характеристики жилья превращаются в признаки модели и две оценки в интерфейсе Tkinter. |
-| [Сервис доставки](https://github.com/SashaStudios/delivery-service-django) | Как форма Django проверяет данные отправителя и получателя и сохраняет заявку. |
-| [Учёт ремонта в 1С](https://github.com/SashaStudios/repair-service-1c) | Как распределены роли менеджера и мастера и какие данные нужны для учёта ремонта. |
-
-Для знакомства с моим кодом лучше всего начать с парковочного сервиса. Для знакомства с проектной работой — со сценария обработки заявки в 1С.
+| [Исправиста · Django и T5](https://github.com/SashaStudios/russian-spellchecker#readme) | Исходная и исправленная фразы рядом. Интерфейс выделяет изменённые слова. |
+| [Оценка квартиры · CatBoost](https://github.com/SashaStudios/apartment-price-estimator#readme) | Двенадцать характеристик объекта, прогноз полной стоимости и цены квадратного метра. |
+| [Доставка · Django и SQLite](https://github.com/SashaStudios/delivery-service-django#readme) | Путь заявки от формы вызова курьера до проверки полей и сохранения в базе. |
+| [Ремонтная мастерская · 1С](https://github.com/SashaStudios/repair-service-1c#readme) | Разбор требований: кто принимает технику, что фиксирует мастер и какие отчёты нужны руководителю. |
