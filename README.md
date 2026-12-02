@@ -1,16 +1,15 @@
-## Hi there 👋
+# Александр · Python и IT-проекты
 
-<!--
-**SashaStudios/SashaStudios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Учусь на первом курсе прикладной информатики. Окончил специальность «Информационные системы и программирование» с отличием. Интересуюсь разработкой на Python и управлением IT-проектами.
 
-Here are some ideas to get you started:
+## Избранные работы
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Проект | Что можно посмотреть |
+| --- | --- |
+| [Парковочный сервис](https://github.com/SashaStudios/smart-parking) | Как данные с камеры проходят через YOLO, EasyOCR и FastAPI в приложение на Kotlin. |
+| [Корректор русского текста](https://github.com/SashaStudios/russian-spellchecker) | Как Django принимает текст, модель T5 исправляет его, а интерфейс показывает изменения. |
+| [Оценка квартиры](https://github.com/SashaStudios/apartment-price-estimator) | Как характеристики жилья превращаются в признаки модели и две оценки в интерфейсе Tkinter. |
+| [Сервис доставки](https://github.com/SashaStudios/delivery-service-django) | Как форма Django проверяет данные отправителя и получателя и сохраняет заявку. |
+| [Учёт ремонта в 1С](https://github.com/SashaStudios/repair-service-1c) | Как распределены роли менеджера и мастера и какие данные нужны для учёта ремонта. |
+
+Для знакомства с моим кодом лучше всего начать с парковочного сервиса. Для знакомства с проектной работой — со сценария обработки заявки в 1С.
